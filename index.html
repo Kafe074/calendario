@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Junta">
+  <title>Junta</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="tb-title" id="tb-title">Junta</div>
+    <div class="tb-sub" id="tb-sub"></div>
+  </header>
+  <main id="app"><div class="loading">Cargando…</div></main>
+  <nav id="tabs" hidden>
+    <button data-tab="inicio"><span>🏠</span>Inicio</button>
+    <button data-tab="reunion"><span>📅</span>Reunión</button>
+    <button data-tab="prestamos"><span>💸</span>Préstamos</button>
+    <button data-tab="socios"><span>👥</span>Socios</button>
+    <button data-tab="mas"><span>⚙️</span>Más</button>
+  </nav>
+  <div id="sheet-bg" hidden></div>
+  <section id="sheet" hidden></section>
+  <div id="toast" hidden></div>
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
