@@ -1,8 +1,6 @@
-// Opcional: puedes poner aquí los datos de tu proyecto Supabase para no
-// tener que escribirlos en el celular. Si los dejas vacíos, la app los pide
-// la primera vez y los guarda en el teléfono.
-// (La "anon key" es pública por diseño; los datos están protegidos por el login.)
+// Datos del proyecto Supabase. La "publishable key" es pública por diseño;
+// los datos están protegidos por el login y las reglas de seguridad (RLS).
 window.JUNTA_CONFIG = {
-  supabaseUrl: "",
-  supabaseAnonKey: ""
+  supabaseUrl: "https://ztglysooceamujtmeism.supabase.co",
+  supabaseAnonKey: "sb_publishable_lDTKW33-mWrR74fLg_Cmxg_DMK6Iwrm"
 };
